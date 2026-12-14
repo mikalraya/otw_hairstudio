@@ -108,7 +108,6 @@ window.OTW_I18N = {
     /* Tim */
     'team.kicker': '<span>04</span> Our team',
     'team.title': 'The people behind <em>the barber chair.</em>',
-    'team.note': 'Sample names and photos, waiting for the real team details.',
     'team.ownerImg': 'Placeholder photo of the owner',
     'team.ownerName': '[Owner Name]',
     'team.quote': '[A short story from the owner: why they opened OTW Hairstudio and what they want customers to feel every time they sit in the chair.]',

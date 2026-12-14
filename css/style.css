@@ -1872,13 +1872,6 @@ button:disabled { cursor: not-allowed; }
   pointer-events: none;
   will-change: transform;
 }
-.team__note {
-  font-size: 0.88rem;
-  color: var(--muted-l);
-  border: 1px dashed rgba(10, 10, 10, 0.4);
-  padding: 0.5rem 0.8rem;
-  border-radius: 3px;
-}
 
 .owner__photo img,
 .member__photo img {
