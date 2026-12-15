@@ -47,7 +47,6 @@ window.OTW_I18N = {
     'address': 'Address',
     'contact': 'Contact',
     'everyday': 'Every day',
-    'toTop': 'Back to top',
 
     /* Hero */
     'hero.img1': 'Barber trimming a customer\'s beard with scissors',
@@ -88,7 +87,6 @@ window.OTW_I18N = {
     /* Harga */
     'prices.kicker': '<span>03</span> Price list',
     'prices.title': 'Clear prices before <em>you take a seat.</em>',
-    'prices.note': 'Sample prices, waiting for the real price list.',
     'pg.hair': 'Haircuts',
     'pg.beard': 'Beard &amp; Face',
     'pg.color': 'Color &amp; Care',

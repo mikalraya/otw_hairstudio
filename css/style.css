@@ -1731,13 +1731,6 @@ button:disabled { cursor: not-allowed; }
   will-change: transform;
 }
 .pricing .container { position: relative; }
-.pricing__note {
-  font-size: 0.88rem;
-  color: var(--muted-d);
-  border: 1px dashed rgba(244, 244, 240, 0.4);
-  padding: 0.5rem 0.8rem;
-  border-radius: 3px;
-}
 
 /* Papan harga mengikuti gaya papan nama putih */
 .board {
@@ -2417,13 +2410,6 @@ button:disabled { cursor: not-allowed; }
   border-top: 1px solid var(--line-d);
   font-size: 0.88rem;
   color: var(--muted-d);
-}
-.to-top {
-  display: inline-block;
-  padding-block: 0.7rem;
-  color: var(--white);
-  font-weight: 600;
-  border-bottom: 1px solid currentColor;
 }
 
 /* ==========================================================================
